@@ -1,0 +1,8 @@
+# Tested with Python 3.12 on Windows 11.
+# Install: python -m pip install -r dependencies.txt
+mss==10.2.0
+numpy==2.5.5
+opencv-python==4.14.0.94
+pywin32==312
+bleak==3.1.0
+windows-capture==2.0.1

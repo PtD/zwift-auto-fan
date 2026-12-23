@@ -1,0 +1,6 @@
+python/.venv/**
+python/__pycache__/**
+**/.mcp.json
+**/settings.local.json
+opencv-training/**
+hw/zwift-fan-backups/**
